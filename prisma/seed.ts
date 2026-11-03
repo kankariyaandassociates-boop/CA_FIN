@@ -1,7 +1,8 @@
-import { PrismaClient, NavLocation, SectionType } from "@prisma/client";
+import { NavLocation, SectionType } from "@prisma/client";
+import { createPrismaClient } from "../lib/db";
 import bcrypt from "bcryptjs";
 
-const prisma = new PrismaClient();
+const prisma = createPrismaClient();
 
 async function seedAdmin() {
   const name = process.env.ADMIN_NAME || "Admin";
