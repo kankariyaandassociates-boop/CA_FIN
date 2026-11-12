@@ -17,11 +17,11 @@ export function Sidebar({
   const hasValidLogo = !!logoUrl && (logoUrl.startsWith("/") || logoUrl.startsWith("http"));
 
   return (
-    <aside className="hidden w-64 shrink-0 flex-col border-r border-navy-800 bg-navy-950 lg:flex">
+    <aside className="hidden w-68 shrink-0 flex-col border-r border-navy-800 bg-navy-950 lg:flex">
       <div className="flex h-16 items-center border-b border-navy-800 px-6">
         {hasValidLogo ? (
           // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-          <Image src={logoUrl!} alt={firmName} width={180} height={32} className="w-auto" />
+          <Image src={logoUrl!} alt={firmName} width={220} height={36} className="w-auto" />
         ) : (
           <span className="font-heading text-base font-semibold text-white">{firmName}</span>
         )}
