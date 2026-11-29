@@ -37,7 +37,7 @@ export default async function ContactPage() {
             loading="lazy"
             title="Location map"
           /> */}
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3577.2445800709534!2d73.02777640000001!3d26.2861701!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39418d92ad1b8c3d%3A0xe950146f4cc53b42!2sKankariya%20and%20Associates!5e0!3m2!1sen!2sin!4v1794462361798!5m2!1sen!2sin" width="600" height="450" className="h-96 w-full rounded-2xl border border-border" loading="lazy" title="Location map"/>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3577.2445800709534!2d73.02777640000001!3d26.2861701!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39418d92ad1b8c3d%3A0xe950146f4cc53b42!2sKankariya%20and%20Associates!5e0!3m2!1sen!2sin!4v1794462361798!5m2!1sen!2sin" width="600" height="450" className="h-96 w-full rounded-2xl border border-border" loading="lazy" title="Location map"/> 
         </div>
       )}
     </div>
